@@ -16350,5 +16350,81 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-11-28T18:40:41+00:00",
+  "block": 475057741,
+  "mode": "rules",
+  "call": "RAY is the one to watch - buyers lead, heating",
+  "focus": "RAY",
+  "confidence": 0.52,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "ZEC",
+    "per_min": 113.8,
+    "traders": 68,
+    "top10": 0.36,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 96.4,
+    "traders": 48,
+    "top10": 0.79,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "MET",
+    "per_min": 92.8,
+    "traders": 72,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "XMR",
+    "per_min": 57.8,
+    "traders": 45,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "GROKSIE",
+    "per_min": 56.2,
+    "traders": 197,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 48.6,
+    "traders": 67,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "HEALTH",
+    "per_min": 36.8,
+    "traders": 104,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 30.6,
+    "traders": 46,
+    "top10": 0.8,
+    "flags": []
+   }
+  ]
  }
 ]
