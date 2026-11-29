@@ -16426,5 +16426,88 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-11-29T00:13:25+00:00",
+  "block": 475151199,
+  "mode": "rules",
+  "call": "USD1 is the one to watch - buyers lead, heating",
+  "focus": "USD1",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "SPCX",
+    "per_min": 178.6,
+    "traders": 267,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "USD1",
+    "per_min": 171.2,
+    "traders": 220,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ME",
+    "per_min": 81.2,
+    "traders": 41,
+    "top10": 0.68,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ROCKET",
+    "per_min": 71.2,
+    "traders": 191,
+    "top10": 0.19,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 61.8,
+    "traders": 43,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 38.6,
+    "traders": 63,
+    "top10": 0.81,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "META",
+    "per_min": 37.6,
+    "traders": 31,
+    "top10": 0.42,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "$WIF",
+    "per_min": 24.6,
+    "traders": 31,
+    "top10": 0.33,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
