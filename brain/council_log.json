@@ -16656,5 +16656,79 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-11-29T22:59:07+00:00",
+  "block": 475535024,
+  "mode": "rules",
+  "call": "ANT is the one to watch - buyers lead, heating",
+  "focus": "ANT",
+  "confidence": 0.52,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "NVDAx",
+    "per_min": 161.0,
+    "traders": 102,
+    "top10": 0.59,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "fuck",
+    "per_min": 121.2,
+    "traders": 288,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "Fortnite2",
+    "per_min": 109.4,
+    "traders": 171,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 106.0,
+    "traders": 89,
+    "top10": 0.37,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 57.4,
+    "traders": 69,
+    "top10": 0.8,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 56.8,
+    "traders": 43,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "RSA",
+    "per_min": 54.4,
+    "traders": 118,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "SOLBRO",
+    "per_min": 53.8,
+    "traders": 141,
+    "top10": 0.24,
+    "flags": []
+   }
+  ]
  }
 ]
