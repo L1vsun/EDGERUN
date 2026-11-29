@@ -16509,5 +16509,77 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-11-29T07:49:57+00:00",
+  "block": 475279825,
+  "mode": "rules",
+  "call": "FOW is the one to watch - heating, new holders",
+  "focus": "FOW",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cyber",
+    "per_min": 293.6,
+    "traders": 620,
+    "top10": 0.06,
+    "flags": []
+   },
+   {
+    "symbol": "FOW",
+    "per_min": 216.8,
+    "traders": 354,
+    "top10": 0.23,
+    "flags": [
+     "heating",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "tp",
+    "per_min": 59.0,
+    "traders": 105,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "XMR",
+    "per_min": 43.2,
+    "traders": 50,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "KPE",
+    "per_min": 35.4,
+    "traders": 16,
+    "top10": 0.7,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "Bug",
+    "per_min": 29.4,
+    "traders": 62,
+    "top10": 0.03,
+    "flags": []
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 27.4,
+    "traders": 50,
+    "top10": 0.54,
+    "flags": []
+   },
+   {
+    "symbol": "Fortnite2",
+    "per_min": 26.6,
+    "traders": 72,
+    "top10": 0.14,
+    "flags": []
+   }
+  ]
  }
 ]
