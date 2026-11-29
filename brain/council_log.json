@@ -16581,5 +16581,80 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-11-29T16:43:56+00:00",
+  "block": 475429887,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.11,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "moneymaxxing",
+    "per_min": 192.0,
+    "traders": 410,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "PUMPCHAN",
+    "per_min": 97.0,
+    "traders": 166,
+    "top10": 0.02,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 57.6,
+    "traders": 101,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "Snowball",
+    "per_min": 38.2,
+    "traders": 82,
+    "top10": 0.22,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BOPZOP",
+    "per_min": 34.8,
+    "traders": 75,
+    "top10": 0.18,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TROLL",
+    "per_min": 32.4,
+    "traders": 42,
+    "top10": 0.27,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 31.2,
+    "traders": 45,
+    "top10": 0.8,
+    "flags": []
+   },
+   {
+    "symbol": "STEADY",
+    "per_min": 31.0,
+    "traders": 63,
+    "top10": 0.23,
+    "flags": []
+   }
+  ]
  }
 ]
