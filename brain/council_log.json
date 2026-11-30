@@ -16808,5 +16808,81 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-11-30T15:57:52+00:00",
+  "block": 475820674,
+  "mode": "rules",
+  "call": "MSTRx is the one to watch - buyers lead, heating",
+  "focus": "MSTRx",
+  "confidence": 0.52,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "ANT",
+    "per_min": 206.0,
+    "traders": 145,
+    "top10": 0.4,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "SLOP",
+    "per_min": 178.0,
+    "traders": 374,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 176.0,
+    "traders": 138,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 127.4,
+    "traders": 127,
+    "top10": 0.59,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 124.2,
+    "traders": 91,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "MSTRx",
+    "per_min": 92.8,
+    "traders": 40,
+    "top10": 0.71,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "MSTR",
+    "per_min": 86.6,
+    "traders": 43,
+    "top10": 0.38,
+    "flags": []
+   },
+   {
+    "symbol": "2Z",
+    "per_min": 71.4,
+    "traders": 29,
+    "top10": 0.44,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
