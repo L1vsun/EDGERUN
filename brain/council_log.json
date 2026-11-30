@@ -16730,5 +16730,83 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-11-30T04:05:48+00:00",
+  "block": 475621093,
+  "mode": "rules",
+  "call": "Calloor is the one to watch - buyers lead, new holders",
+  "focus": "Calloor",
+  "confidence": 0.5,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Coin",
+    "per_min": 220.0,
+    "traders": 354,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 173.6,
+    "traders": 182,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 126.8,
+    "traders": 83,
+    "top10": 0.39,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Calloor",
+    "per_min": 79.4,
+    "traders": 184,
+    "top10": 0.2,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 55.0,
+    "traders": 74,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "SOLBRO",
+    "per_min": 38.0,
+    "traders": 45,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 33.4,
+    "traders": 41,
+    "top10": 0.8,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "MoonBoy",
+    "per_min": 28.8,
+    "traders": 66,
+    "top10": 0.11,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
