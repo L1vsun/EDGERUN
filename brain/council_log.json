@@ -16884,5 +16884,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-01T06:37:08+00:00",
+  "block": 476067106,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "GROKTIMUS",
+    "per_min": 151.0,
+    "traders": 170,
+    "top10": 0.16,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Orange",
+    "per_min": 134.4,
+    "traders": 267,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 128.4,
+    "traders": 103,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "KarenBench",
+    "per_min": 90.6,
+    "traders": 68,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 61.4,
+    "traders": 60,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "xoxa",
+    "per_min": 56.0,
+    "traders": 113,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "INFINITE",
+    "per_min": 28.4,
+    "traders": 55,
+    "top10": 0.15,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "AMZNx",
+    "per_min": 27.8,
+    "traders": 5,
+    "top10": 0.91,
+    "flags": [
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
