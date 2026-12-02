@@ -16961,5 +16961,81 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-02T03:58:53+00:00",
+  "block": 476425844,
+  "mode": "rules",
+  "call": "ANT is the one to watch - buyers lead, heating",
+  "focus": "ANT",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Bonk",
+    "per_min": 1442.6,
+    "traders": 1350,
+    "top10": 0.3,
+    "flags": []
+   },
+   {
+    "symbol": "KOx",
+    "per_min": 400.6,
+    "traders": 439,
+    "top10": 0.98,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "CLAUDIA",
+    "per_min": 170.2,
+    "traders": 273,
+    "top10": 0.19,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 146.6,
+    "traders": 69,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "KNOB",
+    "per_min": 130.0,
+    "traders": 332,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 119.4,
+    "traders": 117,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 107.2,
+    "traders": 87,
+    "top10": 0.36,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 80.4,
+    "traders": 102,
+    "top10": 0.6,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
