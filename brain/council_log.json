@@ -17037,5 +17037,84 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-03T03:39:04+00:00",
+  "block": 476823038,
+  "mode": "rules",
+  "call": "SUPER is the one to watch - buyers lead, new holders",
+  "focus": "SUPER",
+  "confidence": 0.5,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "TERMINUS",
+    "per_min": 356.4,
+    "traders": 495,
+    "top10": 0.16,
+    "flags": []
+   },
+   {
+    "symbol": "BLK",
+    "per_min": 168.2,
+    "traders": 184,
+    "top10": 0.19,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 79.8,
+    "traders": 79,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 78.8,
+    "traders": 114,
+    "top10": 0.33,
+    "flags": []
+   },
+   {
+    "symbol": "SUPER",
+    "per_min": 76.6,
+    "traders": 188,
+    "top10": 0.07,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "VAULT",
+    "per_min": 70.8,
+    "traders": 177,
+    "top10": 0.21,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 51.0,
+    "traders": 76,
+    "top10": 0.27,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PYTH",
+    "per_min": 37.8,
+    "traders": 30,
+    "top10": 0.45,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
