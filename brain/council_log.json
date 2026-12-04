@@ -17271,5 +17271,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-04T21:55:42+00:00",
+  "block": 477532401,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "CARDS",
+    "per_min": 1290.8,
+    "traders": 1090,
+    "top10": 0.72,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 345.4,
+    "traders": 215,
+    "top10": 0.35,
+    "flags": []
+   },
+   {
+    "symbol": "QUANTUM",
+    "per_min": 283.8,
+    "traders": 384,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "OBLOCK",
+    "per_min": 207.2,
+    "traders": 316,
+    "top10": 0.46,
+    "flags": []
+   },
+   {
+    "symbol": "QI",
+    "per_min": 178.6,
+    "traders": 743,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "CHAD",
+    "per_min": 131.4,
+    "traders": 521,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 116.8,
+    "traders": 79,
+    "top10": 0.37,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Jesus",
+    "per_min": 57.0,
+    "traders": 105,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
