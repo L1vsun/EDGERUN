@@ -17197,5 +17197,79 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-04T13:59:16+00:00",
+  "block": 477399277,
+  "mode": "rules",
+  "call": "SAFU is the one to watch - buyers lead, heating",
+  "focus": "SAFU",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "SON",
+    "per_min": 239.4,
+    "traders": 484,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "VIDA",
+    "per_min": 132.2,
+    "traders": 562,
+    "top10": 0.05,
+    "flags": []
+   },
+   {
+    "symbol": "SAFU",
+    "per_min": 130.6,
+    "traders": 245,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Pois",
+    "per_min": 76.6,
+    "traders": 188,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "AEQUOR",
+    "per_min": 70.6,
+    "traders": 191,
+    "top10": 0.34,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 65.2,
+    "traders": 77,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "Bonk",
+    "per_min": 38.8,
+    "traders": 42,
+    "top10": 0.31,
+    "flags": []
+   },
+   {
+    "symbol": "Lucy",
+    "per_min": 37.0,
+    "traders": 111,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
