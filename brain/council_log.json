@@ -17116,5 +17116,86 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-04T04:58:13+00:00",
+  "block": 477247812,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "MALDJAK",
+    "per_min": 208.4,
+    "traders": 427,
+    "top10": 0.15,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SI",
+    "per_min": 143.0,
+    "traders": 321,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 106.4,
+    "traders": 98,
+    "top10": 0.34,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "IBM",
+    "per_min": 92.6,
+    "traders": 131,
+    "top10": 0.23,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "postq",
+    "per_min": 49.4,
+    "traders": 89,
+    "top10": 0.21,
+    "flags": [
+     "sellers lead"
+    ]
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 37.8,
+    "traders": 36,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "qPUMP",
+    "per_min": 37.4,
+    "traders": 113,
+    "top10": 0.26,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "LMAO",
+    "per_min": 35.8,
+    "traders": 17,
+    "top10": 0.55,
+    "flags": [
+     "top-heavy"
+    ]
+   }
+  ]
  }
 ]
