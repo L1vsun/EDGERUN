@@ -17494,5 +17494,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-05T20:47:47+00:00",
+  "block": 477917192,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 398.8,
+    "traders": 215,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "QBTC",
+    "per_min": 150.4,
+    "traders": 49,
+    "top10": 0.25,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 99.8,
+    "traders": 69,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 64.8,
+    "traders": 89,
+    "top10": 0.58,
+    "flags": []
+   },
+   {
+    "symbol": "CyberRat",
+    "per_min": 64.0,
+    "traders": 154,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 54.8,
+    "traders": 98,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 47.6,
+    "traders": 7,
+    "top10": 0.87,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Jesus",
+    "per_min": 26.8,
+    "traders": 69,
+    "top10": 0.18,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
