@@ -17348,5 +17348,74 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-05T03:22:18+00:00",
+  "block": 477623804,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.11,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 560.8,
+    "traders": 332,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 372.4,
+    "traders": 152,
+    "top10": 0.32,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 262.8,
+    "traders": 201,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "wNEAR",
+    "per_min": 128.6,
+    "traders": 79,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 120.8,
+    "traders": 77,
+    "top10": 0.21,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 117.0,
+    "traders": 87,
+    "top10": 0.8,
+    "flags": []
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 109.2,
+    "traders": 86,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 101.6,
+    "traders": 103,
+    "top10": 0.57,
+    "flags": []
+   }
+  ]
  }
 ]
