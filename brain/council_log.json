@@ -17417,5 +17417,82 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-05T12:25:41+00:00",
+  "block": 477776293,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "QI",
+    "per_min": 193.6,
+    "traders": 195,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "Sitoshi",
+    "per_min": 57.4,
+    "traders": 147,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "WAFL",
+    "per_min": 51.2,
+    "traders": 33,
+    "top10": 0.77,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 47.0,
+    "traders": 45,
+    "top10": 0.34,
+    "flags": []
+   },
+   {
+    "symbol": "Satoshi",
+    "per_min": 38.2,
+    "traders": 20,
+    "top10": 0.31,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "XMR",
+    "per_min": 37.0,
+    "traders": 36,
+    "top10": 0.22,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "STONKS",
+    "per_min": 34.8,
+    "traders": 18,
+    "top10": 0.59,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "SIP-360",
+    "per_min": 34.2,
+    "traders": 84,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
