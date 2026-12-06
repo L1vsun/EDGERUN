@@ -17571,5 +17571,79 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-06T02:03:55+00:00",
+  "block": 478006070,
+  "mode": "rules",
+  "call": "RAY is the one to watch - buyers lead, heating",
+  "focus": "RAY",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 383.0,
+    "traders": 169,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 219.2,
+    "traders": 126,
+    "top10": 0.33,
+    "flags": []
+   },
+   {
+    "symbol": "QI",
+    "per_min": 181.6,
+    "traders": 183,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 174.2,
+    "traders": 122,
+    "top10": 0.57,
+    "flags": []
+   },
+   {
+    "symbol": "TENDIES",
+    "per_min": 158.8,
+    "traders": 223,
+    "top10": 0.35,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 150.4,
+    "traders": 82,
+    "top10": 0.35,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 144.4,
+    "traders": 80,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 111.2,
+    "traders": 66,
+    "top10": 0.8,
+    "flags": []
+   }
+  ]
  }
 ]
