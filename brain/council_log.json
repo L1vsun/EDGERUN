@@ -17717,5 +17717,84 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-06T19:02:43+00:00",
+  "block": 478292395,
+  "mode": "rules",
+  "call": "CAT is the one to watch - heating, new holders",
+  "focus": "CAT",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 2048.6,
+    "traders": 1521,
+    "top10": 0.6,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "CAT",
+    "per_min": 350.4,
+    "traders": 511,
+    "top10": 0.21,
+    "flags": [
+     "heating",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 185.0,
+    "traders": 172,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 108.8,
+    "traders": 101,
+    "top10": 0.34,
+    "flags": []
+   },
+   {
+    "symbol": "maxxing",
+    "per_min": 73.6,
+    "traders": 168,
+    "top10": 0.2,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "HNT",
+    "per_min": 60.0,
+    "traders": 43,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "KMNO",
+    "per_min": 33.4,
+    "traders": 37,
+    "top10": 0.52,
+    "flags": []
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 32.0,
+    "traders": 45,
+    "top10": 0.21,
+    "flags": [
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
