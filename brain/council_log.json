@@ -17645,5 +17645,77 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-06T10:42:30+00:00",
+  "block": 478151984,
+  "mode": "rules",
+  "call": "USELESS is the one to watch - buyers lead, heating",
+  "focus": "USELESS",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "\u30af\u30de",
+    "per_min": 256.2,
+    "traders": 421,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 241.4,
+    "traders": 101,
+    "top10": 0.8,
+    "flags": []
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 164.8,
+    "traders": 101,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "ORE",
+    "per_min": 147.2,
+    "traders": 100,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "MET",
+    "per_min": 89.2,
+    "traders": 49,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "USELESS",
+    "per_min": 74.8,
+    "traders": 70,
+    "top10": 0.39,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Dopameme",
+    "per_min": 43.8,
+    "traders": 111,
+    "top10": 0.39,
+    "flags": []
+   },
+   {
+    "symbol": "Zeus",
+    "per_min": 42.4,
+    "traders": 84,
+    "top10": 0.13,
+    "flags": []
+   }
+  ]
  }
 ]
