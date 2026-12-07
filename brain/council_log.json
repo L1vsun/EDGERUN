@@ -17796,5 +17796,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-07T01:23:47+00:00",
+  "block": 478399645,
+  "mode": "rules",
+  "call": "JUP is the one to watch - buyers lead, heating",
+  "focus": "JUP",
+  "confidence": 0.52,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 189.0,
+    "traders": 216,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 144.0,
+    "traders": 77,
+    "top10": 0.39,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 125.0,
+    "traders": 71,
+    "top10": 0.58,
+    "flags": []
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 92.8,
+    "traders": 119,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "USELESS",
+    "per_min": 92.0,
+    "traders": 41,
+    "top10": 0.39,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "$WIF",
+    "per_min": 82.8,
+    "traders": 96,
+    "top10": 0.34,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 82.2,
+    "traders": 69,
+    "top10": 0.15,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BITCOINER",
+    "per_min": 75.4,
+    "traders": 119,
+    "top10": 0.17,
+    "flags": []
+   }
+  ]
  }
 ]
