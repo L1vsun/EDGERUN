@@ -18110,5 +18110,87 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-08T22:00:02+00:00",
+  "block": 479152381,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "RUMORS",
+    "per_min": 555.8,
+    "traders": 836,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "ORE",
+    "per_min": 62.0,
+    "traders": 68,
+    "top10": 0.3,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Fapcoin",
+    "per_min": 33.2,
+    "traders": 36,
+    "top10": 0.34,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Jeje",
+    "per_min": 30.6,
+    "traders": 67,
+    "top10": 0.3,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SCOOPS",
+    "per_min": 28.4,
+    "traders": 47,
+    "top10": 0.29,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "CALL",
+    "per_min": 21.4,
+    "traders": 51,
+    "top10": 0.11,
+    "flags": []
+   },
+   {
+    "symbol": "GRIFFAIN",
+    "per_min": 20.4,
+    "traders": 2,
+    "top10": 0.48,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "call",
+    "per_min": 19.8,
+    "traders": 60,
+    "top10": 0.02,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   }
+  ]
  }
 ]
