@@ -18269,5 +18269,89 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-09T22:04:28+00:00",
+  "block": 479557901,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.15,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "NVDAx",
+    "per_min": 903.0,
+    "traders": 722,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "TWO",
+    "per_min": 85.4,
+    "traders": 178,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 74.4,
+    "traders": 87,
+    "top10": 0.58,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 70.2,
+    "traders": 100,
+    "top10": 0.6,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "NVDA",
+    "per_min": 63.0,
+    "traders": 41,
+    "top10": 0.29,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "SQL",
+    "per_min": 46.8,
+    "traders": 117,
+    "top10": 0.24,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "QQQx",
+    "per_min": 44.6,
+    "traders": 24,
+    "top10": 0.76,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TTWO",
+    "per_min": 44.2,
+    "traders": 38,
+    "top10": 0.39,
+    "flags": [
+     "sellers lead",
+     "new holders",
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
