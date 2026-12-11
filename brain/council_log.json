@@ -18508,5 +18508,79 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-11T21:13:22+00:00",
+  "block": 480348979,
+  "mode": "rules",
+  "call": "JOYCAT is the one to watch - heating, new holders",
+  "focus": "JOYCAT",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "CALYPSO",
+    "per_min": 1385.0,
+    "traders": 1725,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "ASI",
+    "per_min": 557.0,
+    "traders": 979,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "JOYCAT",
+    "per_min": 280.4,
+    "traders": 490,
+    "top10": 0.28,
+    "flags": [
+     "heating",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 90.0,
+    "traders": 111,
+    "top10": 0.6,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TWO",
+    "per_min": 72.0,
+    "traders": 154,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 71.2,
+    "traders": 76,
+    "top10": 0.33,
+    "flags": []
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 60.0,
+    "traders": 55,
+    "top10": 0.58,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 48.0,
+    "traders": 37,
+    "top10": 0.8,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
