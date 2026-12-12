@@ -18582,5 +18582,79 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-12T11:20:06+00:00",
+  "block": 480586195,
+  "mode": "rules",
+  "call": "wOw is the one to watch - buyers lead, new holders",
+  "focus": "wOw",
+  "confidence": 0.49,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "STONK",
+    "per_min": 103.2,
+    "traders": 109,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "wOw",
+    "per_min": 55.0,
+    "traders": 130,
+    "top10": 0.03,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "CALYPSO",
+    "per_min": 42.4,
+    "traders": 78,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "BERT",
+    "per_min": 30.2,
+    "traders": 21,
+    "top10": 0.64,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "Punch",
+    "per_min": 16.4,
+    "traders": 46,
+    "top10": 0.1,
+    "flags": []
+   },
+   {
+    "symbol": "PRAYWORL",
+    "per_min": 15.8,
+    "traders": 16,
+    "top10": 0.5,
+    "flags": []
+   },
+   {
+    "symbol": "XMR",
+    "per_min": 15.4,
+    "traders": 20,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 14.6,
+    "traders": 23,
+    "top10": 0.8,
+    "flags": []
+   }
+  ]
  }
 ]
