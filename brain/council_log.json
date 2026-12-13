@@ -18732,5 +18732,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-13T18:12:59+00:00",
+  "block": 481103906,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Punch",
+    "per_min": 280.2,
+    "traders": 383,
+    "top10": 0.11,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ZK256",
+    "per_min": 183.4,
+    "traders": 213,
+    "top10": 0.23,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "WOMAN",
+    "per_min": 154.0,
+    "traders": 298,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 140.8,
+    "traders": 142,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "kot",
+    "per_min": 138.0,
+    "traders": 331,
+    "top10": 0.0,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 127.8,
+    "traders": 162,
+    "top10": 0.27,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 80.6,
+    "traders": 8,
+    "top10": 0.87,
+    "flags": []
+   },
+   {
+    "symbol": "SPX",
+    "per_min": 66.6,
+    "traders": 81,
+    "top10": 0.16,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
