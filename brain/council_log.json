@@ -18883,5 +18883,78 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-15T05:28:44+00:00",
+  "block": 481691402,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.07,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "ZEC",
+    "per_min": 108.4,
+    "traders": 184,
+    "top10": 0.34,
+    "flags": []
+   },
+   {
+    "symbol": "BEAT",
+    "per_min": 98.6,
+    "traders": 30,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 61.8,
+    "traders": 50,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "NOVA",
+    "per_min": 40.4,
+    "traders": 100,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "2Z",
+    "per_min": 33.8,
+    "traders": 29,
+    "top10": 0.44,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SKYNET",
+    "per_min": 25.0,
+    "traders": 36,
+    "top10": 0.28,
+    "flags": []
+   },
+   {
+    "symbol": "SOOTS",
+    "per_min": 24.8,
+    "traders": 6,
+    "top10": 0.51,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "Modu-i",
+    "per_min": 24.4,
+    "traders": 61,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
