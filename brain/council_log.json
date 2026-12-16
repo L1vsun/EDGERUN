@@ -19106,5 +19106,85 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-16T21:31:22+00:00",
+  "block": 482353363,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Blanda",
+    "per_min": 197.6,
+    "traders": 361,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "CREDIT",
+    "per_min": 120.0,
+    "traders": 235,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "ULTRA",
+    "per_min": 39.2,
+    "traders": 7,
+    "top10": 0.61,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "BROK",
+    "per_min": 19.6,
+    "traders": 40,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "BULL",
+    "per_min": 17.6,
+    "traders": 11,
+    "top10": 0.51,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "MSANTA",
+    "per_min": 12.0,
+    "traders": 49,
+    "top10": 0.08,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "NEURON",
+    "per_min": 8.2,
+    "traders": 34,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SATINU",
+    "per_min": 6.6,
+    "traders": 3,
+    "top10": 0.51,
+    "flags": [
+     "top-heavy",
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
