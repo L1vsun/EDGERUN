@@ -18956,5 +18956,81 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-16T01:28:27+00:00",
+  "block": 482022745,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 283.6,
+    "traders": 363,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "DAUNTLESS",
+    "per_min": 75.0,
+    "traders": 72,
+    "top10": 0.27,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "TWO",
+    "per_min": 67.0,
+    "traders": 124,
+    "top10": 0.16,
+    "flags": []
+   },
+   {
+    "symbol": "xQc",
+    "per_min": 51.2,
+    "traders": 93,
+    "top10": 0.25,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "LMAO",
+    "per_min": 39.0,
+    "traders": 18,
+    "top10": 0.66,
+    "flags": [
+     "top-heavy",
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "CHILLHOUSE",
+    "per_min": 24.6,
+    "traders": 34,
+    "top10": 0.28,
+    "flags": []
+   },
+   {
+    "symbol": "PUSSY",
+    "per_min": 24.2,
+    "traders": 47,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "Scooby",
+    "per_min": 19.0,
+    "traders": 11,
+    "top10": 0.7,
+    "flags": [
+     "top-heavy"
+    ]
+   }
+  ]
  }
 ]
