@@ -19032,5 +19032,79 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-16T12:50:27+00:00",
+  "block": 482211088,
+  "mode": "rules",
+  "call": "ALBERT is the one to watch - buyers lead, new holders",
+  "focus": "ALBERT",
+  "confidence": 0.49,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "MCU",
+    "per_min": 305.2,
+    "traders": 506,
+    "top10": 0.0,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 209.0,
+    "traders": 215,
+    "top10": 0.55,
+    "flags": []
+   },
+   {
+    "symbol": "Achi",
+    "per_min": 131.6,
+    "traders": 231,
+    "top10": 0.16,
+    "flags": []
+   },
+   {
+    "symbol": "SELLOR",
+    "per_min": 81.4,
+    "traders": 95,
+    "top10": 0.28,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BEAT",
+    "per_min": 64.6,
+    "traders": 42,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 58.0,
+    "traders": 46,
+    "top10": 0.8,
+    "flags": []
+   },
+   {
+    "symbol": "ALBERT",
+    "per_min": 58.0,
+    "traders": 164,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "TETSUO",
+    "per_min": 53.8,
+    "traders": 82,
+    "top10": 0.13,
+    "flags": []
+   }
+  ]
  }
 ]
