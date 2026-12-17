@@ -19414,5 +19414,83 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-17T20:17:50+00:00",
+  "block": 482736544,
+  "mode": "rules",
+  "call": "Claude is the one to watch - buyers lead, new holders",
+  "focus": "Claude",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Claude",
+    "per_min": 345.4,
+    "traders": 1097,
+    "top10": 0.06,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 255.6,
+    "traders": 317,
+    "top10": 0.39,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 173.8,
+    "traders": 174,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "TWO",
+    "per_min": 67.6,
+    "traders": 101,
+    "top10": 0.17,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Claude",
+    "per_min": 57.0,
+    "traders": 140,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "NOAH",
+    "per_min": 41.2,
+    "traders": 77,
+    "top10": 0.45,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JokeBear",
+    "per_min": 31.4,
+    "traders": 62,
+    "top10": 0.31,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 30.8,
+    "traders": 44,
+    "top10": 0.22,
+    "flags": [
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
