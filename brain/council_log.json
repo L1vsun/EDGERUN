@@ -19492,5 +19492,80 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-17T23:45:41+00:00",
+  "block": 482793785,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "E/OPT",
+    "per_min": 933.8,
+    "traders": 944,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 562.6,
+    "traders": 162,
+    "top10": 0.13,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 209.6,
+    "traders": 178,
+    "top10": 0.57,
+    "flags": []
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 130.0,
+    "traders": 65,
+    "top10": 0.15,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "TSLAx",
+    "per_min": 121.4,
+    "traders": 100,
+    "top10": 0.66,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 110.2,
+    "traders": 122,
+    "top10": 0.22,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 69.4,
+    "traders": 58,
+    "top10": 0.59,
+    "flags": []
+   },
+   {
+    "symbol": "katakana",
+    "per_min": 61.6,
+    "traders": 130,
+    "top10": 0.29,
+    "flags": []
+   }
+  ]
  }
 ]
