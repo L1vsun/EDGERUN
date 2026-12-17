@@ -19186,5 +19186,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-17T02:03:05+00:00",
+  "block": 482430492,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Pablito",
+    "per_min": 393.8,
+    "traders": 606,
+    "top10": 0.06,
+    "flags": []
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 319.2,
+    "traders": 183,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Pablito",
+    "per_min": 229.0,
+    "traders": 498,
+    "top10": 0.26,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 147.8,
+    "traders": 108,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 124.8,
+    "traders": 123,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 113.6,
+    "traders": 74,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "AgenC",
+    "per_min": 113.6,
+    "traders": 178,
+    "top10": 0.55,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 103.4,
+    "traders": 94,
+    "top10": 0.56,
+    "flags": []
+   }
+  ]
  }
 ]
