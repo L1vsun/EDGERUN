@@ -19263,5 +19263,81 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-17T08:43:07+00:00",
+  "block": 482542519,
+  "mode": "rules",
+  "call": "EPIK is the one to watch - buyers lead, heating, new holders",
+  "focus": "EPIK",
+  "confidence": 0.59,
+  "action": "SPEAK",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 176.2,
+    "traders": 159,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "Anime",
+    "per_min": 133.4,
+    "traders": 288,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "TOYS",
+    "per_min": 121.2,
+    "traders": 225,
+    "top10": 0.61,
+    "flags": [
+     "top-heavy",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "EPIK",
+    "per_min": 116.2,
+    "traders": 147,
+    "top10": 0.58,
+    "flags": [
+     "buyers lead",
+     "heating",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 87.6,
+    "traders": 156,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 87.2,
+    "traders": 122,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 79.8,
+    "traders": 111,
+    "top10": 0.56,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 61.4,
+    "traders": 51,
+    "top10": 0.15,
+    "flags": []
+   }
+  ]
  }
 ]
