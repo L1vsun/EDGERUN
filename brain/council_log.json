@@ -19339,5 +19339,80 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-17T15:37:27+00:00",
+  "block": 482658419,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.09,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "404",
+    "per_min": 441.0,
+    "traders": 566,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "Raul",
+    "per_min": 141.6,
+    "traders": 234,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 90.0,
+    "traders": 76,
+    "top10": 0.59,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "AgenC",
+    "per_min": 82.2,
+    "traders": 121,
+    "top10": 0.55,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 51.4,
+    "traders": 46,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "GOOGLx",
+    "per_min": 48.2,
+    "traders": 44,
+    "top10": 0.59,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TTWO",
+    "per_min": 45.2,
+    "traders": 58,
+    "top10": 0.37,
+    "flags": []
+   },
+   {
+    "symbol": "BEAT",
+    "per_min": 40.4,
+    "traders": 30,
+    "top10": 0.21,
+    "flags": []
+   }
+  ]
  }
 ]
