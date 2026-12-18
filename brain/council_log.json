@@ -19798,5 +19798,80 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-18T20:44:04+00:00",
+  "block": 483140993,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "FRONTIER",
+    "per_min": 145.4,
+    "traders": 194,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "\u30c4\u30b0\u30df",
+    "per_min": 112.8,
+    "traders": 248,
+    "top10": 0.32,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "BAWK",
+    "per_min": 94.6,
+    "traders": 162,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "20267",
+    "per_min": 68.6,
+    "traders": 185,
+    "top10": 0.24,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 60.6,
+    "traders": 61,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "Bonk",
+    "per_min": 59.0,
+    "traders": 68,
+    "top10": 0.3,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 50.4,
+    "traders": 58,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 39.8,
+    "traders": 36,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
