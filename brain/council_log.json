@@ -19724,5 +19724,79 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-18T16:27:36+00:00",
+  "block": 483070123,
+  "mode": "rules",
+  "call": "RAY is the one to watch - buyers lead, heating",
+  "focus": "RAY",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 507.0,
+    "traders": 252,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 409.6,
+    "traders": 334,
+    "top10": 0.29,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "CHEPE",
+    "per_min": 279.0,
+    "traders": 600,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 168.2,
+    "traders": 230,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 158.4,
+    "traders": 78,
+    "top10": 0.79,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 149.8,
+    "traders": 82,
+    "top10": 0.4,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 131.2,
+    "traders": 78,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 103.6,
+    "traders": 68,
+    "top10": 0.23,
+    "flags": []
+   }
+  ]
  }
 ]
