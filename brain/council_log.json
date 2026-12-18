@@ -19646,5 +19646,83 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-18T10:27:27+00:00",
+  "block": 482970624,
+  "mode": "rules",
+  "call": "Fartcoin is the one to watch - buyers lead, heating",
+  "focus": "Fartcoin",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 265.6,
+    "traders": 287,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "PEERSWAP",
+    "per_min": 230.4,
+    "traders": 486,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "ADAM",
+    "per_min": 102.2,
+    "traders": 197,
+    "top10": 0.26,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Fartcoin",
+    "per_min": 74.6,
+    "traders": 44,
+    "top10": 0.33,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 63.2,
+    "traders": 135,
+    "top10": 0.58,
+    "flags": []
+   },
+   {
+    "symbol": "HALO",
+    "per_min": 57.2,
+    "traders": 125,
+    "top10": 0.02,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "EARTH",
+    "per_min": 50.4,
+    "traders": 147,
+    "top10": 0.31,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 47.4,
+    "traders": 29,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
