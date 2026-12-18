@@ -19567,5 +19567,84 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-18T04:00:02+00:00",
+  "block": 482863896,
+  "mode": "rules",
+  "call": "Klein11 is the one to watch - buyers lead, heating, new holders",
+  "focus": "Klein11",
+  "confidence": 0.59,
+  "action": "SPEAK",
+  "tokens": [
+   {
+    "symbol": "OPENAI",
+    "per_min": 214.0,
+    "traders": 270,
+    "top10": 0.49,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 125.0,
+    "traders": 23,
+    "top10": 0.85,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Klein11",
+    "per_min": 115.2,
+    "traders": 246,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead",
+     "heating",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 113.6,
+    "traders": 128,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 50.6,
+    "traders": 89,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "DIARRHEA",
+    "per_min": 34.0,
+    "traders": 54,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "KATAKANA",
+    "per_min": 27.8,
+    "traders": 82,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "MARIN",
+    "per_min": 24.0,
+    "traders": 17,
+    "top10": 0.6,
+    "flags": [
+     "top-heavy"
+    ]
+   }
+  ]
  }
 ]
