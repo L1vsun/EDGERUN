@@ -1,249 +1,263 @@
 {
  "mode": "rules",
- "generated_at": "2026-12-19T16:32:53+00:00",
+ "generated_at": "2026-12-19T20:01:29+00:00",
  "model": "rule-based",
- "block": 483469841,
+ "block": 483527625,
  "window_seconds": 300,
  "chain": {
-  "trades_total": 12118,
-  "traders_total": 3437,
+  "trades_total": 10900,
+  "traders_total": 3814,
   "tokens_moving": 79
  },
  "tokens": [
   {
-   "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-   "symbol": "PUMP",
-   "trades": 3574,
-   "per_min": 714.8,
-   "traders": 818,
-   "new_holders": 15,
-   "buys": 1961,
-   "sells": 1613,
-   "top10": 0.6,
+   "address": "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump",
+   "symbol": "MISANTHROPIC",
+   "trades": 2343,
+   "per_min": 468.6,
+   "traders": 713,
+   "new_holders": 24,
+   "buys": 1654,
+   "sells": 689,
+   "top10": 0.07,
    "mint_open": false,
-   "verified": true,
+   "verified": false,
    "accel": 1.48,
    "quote_asset": false,
    "is_new": false,
-   "age_min": 756081,
-   "launchpad": null,
-   "flags": []
+   "age_min": 73,
+   "launchpad": "pump.fun",
+   "flags": [
+    "buyers lead"
+   ]
   },
   {
-   "address": "2W7mzxUnYwUqdi5fFVArAi5WpwKPVqTc956xQnkgnWq3",
-   "symbol": "Banthropic",
-   "trades": 2411,
-   "per_min": 482.2,
-   "traders": 627,
-   "new_holders": 30,
-   "buys": 1273,
-   "sells": 1138,
-   "top10": 0.26,
+   "address": "4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump",
+   "symbol": "PUMPTRACK",
+   "trades": 1981,
+   "per_min": 396.2,
+   "traders": 730,
+   "new_holders": 37,
+   "buys": 1644,
+   "sells": 337,
+   "top10": 0.13,
    "mint_open": false,
    "verified": false,
-   "accel": 1.89,
+   "accel": 1.77,
    "quote_asset": false,
    "is_new": false,
-   "age_min": 116,
+   "age_min": 73,
    "launchpad": "pump.fun",
-   "flags": []
+   "flags": [
+    "buyers lead"
+   ]
   },
   {
-   "address": "7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump",
-   "symbol": "FIX6900",
-   "trades": 1471,
-   "per_min": 294.2,
-   "traders": 558,
-   "new_holders": 242,
-   "buys": 681,
-   "sells": 790,
+   "address": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+   "symbol": "INSTAR",
+   "trades": 1539,
+   "per_min": 307.8,
+   "traders": 535,
+   "new_holders": 63,
+   "buys": 786,
+   "sells": 753,
    "top10": 0.23,
    "mint_open": false,
    "verified": false,
-   "accel": 1.0,
+   "accel": 1.27,
    "quote_asset": false,
-   "is_new": true,
-   "age_min": 12,
+   "is_new": false,
+   "age_min": 77,
    "launchpad": "pump.fun",
    "flags": []
   },
   {
-   "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
-   "symbol": "BIRB",
-   "trades": 790,
-   "per_min": 158.0,
-   "traders": 22,
-   "new_holders": 3,
-   "buys": 387,
-   "sells": 403,
-   "top10": 0.83,
-   "mint_open": false,
-   "verified": true,
-   "accel": 1.23,
-   "quote_asset": false,
-   "is_new": false,
-   "age_min": 469746,
-   "launchpad": null,
-   "flags": []
-  },
-  {
-   "address": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
-   "symbol": "ANT",
-   "trades": 665,
-   "per_min": 133.0,
-   "traders": 147,
-   "new_holders": 1,
-   "buys": 327,
-   "sells": 338,
-   "top10": 0.34,
-   "mint_open": false,
-   "verified": true,
-   "accel": 0.85,
-   "quote_asset": false,
-   "is_new": false,
-   "age_min": 63539,
-   "launchpad": null,
-   "flags": []
-  },
-  {
-   "address": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
-   "symbol": "Santa",
-   "trades": 348,
-   "per_min": 69.6,
-   "traders": 150,
-   "new_holders": 0,
-   "buys": 172,
-   "sells": 176,
-   "top10": 0.21,
+   "address": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+   "symbol": "BAWK",
+   "trades": 1483,
+   "per_min": 296.6,
+   "traders": 371,
+   "new_holders": 53,
+   "buys": 809,
+   "sells": 674,
+   "top10": 0.2,
    "mint_open": false,
    "verified": false,
-   "accel": 2.44,
+   "accel": 5.95,
    "quote_asset": false,
    "is_new": false,
-   "age_min": 820,
+   "age_min": 1447,
    "launchpad": "pump.fun",
    "flags": [
     "heating"
    ]
   },
   {
-   "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-   "symbol": "ZEC",
-   "trades": 336,
-   "per_min": 67.2,
-   "traders": 141,
-   "new_holders": 0,
-   "buys": 175,
-   "sells": 161,
-   "top10": 0.29,
-   "mint_open": false,
-   "verified": true,
-   "accel": 1.91,
-   "quote_asset": false,
-   "is_new": false,
-   "age_min": 619161,
-   "launchpad": null,
-   "flags": []
-  },
-  {
-   "address": "HLXUehknfBiMsQ74QJE9gvnzeKicdLCPgzftxwDdpump",
-   "symbol": "DOF",
-   "trades": 330,
-   "per_min": 66.0,
-   "traders": 33,
-   "new_holders": 0,
-   "buys": 325,
-   "sells": 5,
-   "top10": 0.1,
+   "address": "BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump",
+   "symbol": "Bella",
+   "trades": 833,
+   "per_min": 166.6,
+   "traders": 432,
+   "new_holders": 149,
+   "buys": 528,
+   "sells": 305,
+   "top10": 0.26,
    "mint_open": false,
    "verified": false,
-   "accel": 1.05,
+   "accel": 2.64,
    "quote_asset": false,
    "is_new": false,
-   "age_min": 4269,
+   "age_min": 5431,
    "launchpad": "pump.fun",
    "flags": [
-    "buyers lead"
+    "buyers lead",
+    "heating"
    ]
   },
   {
-   "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
-   "symbol": "HYPE",
-   "trades": 289,
-   "per_min": 57.8,
-   "traders": 44,
-   "new_holders": 1,
-   "buys": 186,
-   "sells": 103,
-   "top10": 0.23,
-   "mint_open": false,
-   "verified": true,
-   "accel": 1.28,
-   "quote_asset": false,
-   "is_new": false,
-   "age_min": 626322,
-   "launchpad": null,
-   "flags": [
-    "buyers lead"
-   ]
-  },
-  {
-   "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-   "symbol": "three",
-   "trades": 265,
-   "per_min": 53.0,
-   "traders": 176,
-   "new_holders": 0,
-   "buys": 152,
-   "sells": 113,
-   "top10": 0.13,
-   "mint_open": false,
-   "verified": true,
-   "accel": 0.9,
-   "quote_asset": false,
-   "is_new": false,
-   "age_min": 337611,
-   "launchpad": "pump.fun",
-   "flags": []
-  },
-  {
-   "address": "HvwJDV8hSMwb66Qz327Grr25jZpu7Ah6zqQ91258pump",
-   "symbol": "DINO",
-   "trades": 148,
-   "per_min": 29.6,
-   "traders": 66,
-   "new_holders": 1,
-   "buys": 79,
-   "sells": 69,
+   "address": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+   "symbol": "SixM",
+   "trades": 472,
+   "per_min": 94.4,
+   "traders": 220,
+   "new_holders": 26,
+   "buys": 263,
+   "sells": 209,
    "top10": 0.18,
    "mint_open": false,
    "verified": false,
-   "accel": 1.0,
+   "accel": 0.75,
    "quote_asset": false,
-   "is_new": true,
-   "age_min": 0,
+   "is_new": false,
+   "age_min": 95,
    "launchpad": "pump.fun",
    "flags": []
   },
   {
-   "address": "9ZRu8MtsnHxHELjW9b7oSFhwQcQsoCniBfxMyKWZpump",
-   "symbol": "income",
-   "trades": 87,
-   "per_min": 17.4,
-   "traders": 18,
+   "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "symbol": "AgenC",
+   "trades": 240,
+   "per_min": 48.0,
+   "traders": 81,
    "new_holders": 0,
-   "buys": 48,
-   "sells": 39,
-   "top10": 0.52,
+   "buys": 119,
+   "sells": 121,
+   "top10": 0.55,
    "mint_open": false,
-   "verified": false,
-   "accel": 1.0,
+   "verified": true,
+   "accel": 4.67,
    "quote_asset": false,
-   "is_new": true,
-   "age_min": 1,
+   "is_new": false,
+   "age_min": 428892,
    "launchpad": "pump.fun",
    "flags": [
-    "top-heavy"
+    "heating"
+   ]
+  },
+  {
+   "address": "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump",
+   "symbol": "ANTG",
+   "trades": 200,
+   "per_min": 40.0,
+   "traders": 99,
+   "new_holders": 29,
+   "buys": 134,
+   "sells": 66,
+   "top10": 0.27,
+   "mint_open": false,
+   "verified": false,
+   "accel": 9.98,
+   "quote_asset": false,
+   "is_new": false,
+   "age_min": 567,
+   "launchpad": "pump.fun",
+   "flags": [
+    "buyers lead",
+    "heating"
+   ]
+  },
+  {
+   "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "symbol": "JUP",
+   "trades": 126,
+   "per_min": 25.2,
+   "traders": 41,
+   "new_holders": 0,
+   "buys": 72,
+   "sells": 54,
+   "top10": 0.15,
+   "mint_open": false,
+   "verified": true,
+   "accel": 0.33,
+   "quote_asset": false,
+   "is_new": false,
+   "age_min": 1519348,
+   "launchpad": null,
+   "flags": [
+    "cooling"
+   ]
+  },
+  {
+   "address": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
+   "symbol": "WHOSRIGHT",
+   "trades": 126,
+   "per_min": 25.2,
+   "traders": 81,
+   "new_holders": 5,
+   "buys": 79,
+   "sells": 47,
+   "top10": 0.25,
+   "mint_open": false,
+   "verified": false,
+   "accel": 1.73,
+   "quote_asset": false,
+   "is_new": false,
+   "age_min": 1401,
+   "launchpad": "pump.fun",
+   "flags": [
+    "buyers lead"
+   ]
+  },
+  {
+   "address": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "symbol": "QI",
+   "trades": 114,
+   "per_min": 22.8,
+   "traders": 20,
+   "new_holders": 4,
+   "buys": 65,
+   "sells": 49,
+   "top10": 0.21,
+   "mint_open": false,
+   "verified": false,
+   "accel": 2.69,
+   "quote_asset": false,
+   "is_new": false,
+   "age_min": 103190,
+   "launchpad": "pump.fun",
+   "flags": [
+    "heating"
+   ]
+  },
+  {
+   "address": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "symbol": "MET",
+   "trades": 83,
+   "per_min": 16.6,
+   "traders": 19,
+   "new_holders": 0,
+   "buys": 57,
+   "sells": 26,
+   "top10": 0.31,
+   "mint_open": false,
+   "verified": true,
+   "accel": 1.8,
+   "quote_asset": false,
+   "is_new": false,
+   "age_min": 611073,
+   "launchpad": "met-dbc",
+   "flags": [
+    "buyers lead"
    ]
   }
  ],
@@ -253,19 +267,19 @@
    "name": "Scout",
    "region": "sensory cortex",
    "says": {
-    "headline": "79 tokens moving \u00b7 4 showing something worth a look",
+    "headline": "79 tokens moving \u00b7 10 showing something worth a look",
     "tokens": [
      {
-      "symbol": "Santa",
-      "what": "70 trades/min and running 2.4x its own hourly average"
+      "symbol": "MISANTHROPIC",
+      "what": "1654 buys against 689 sells, 469/min across 713 wallets"
      },
      {
-      "symbol": "DOF",
-      "what": "325 buys against 5 sells, 66/min across 33 wallets"
+      "symbol": "PUMPTRACK",
+      "what": "1644 buys against 337 sells, 396/min across 730 wallets"
      },
      {
-      "symbol": "HYPE",
-      "what": "186 buys against 103 sells, 58/min across 44 wallets"
+      "symbol": "BAWK",
+      "what": "297 trades/min and running 6.0x its own hourly average"
      }
     ],
     "quiet": false
@@ -276,19 +290,14 @@
    "name": "Skeptic",
    "region": "inhibitory prefrontal",
    "says": {
-    "verdict": "1 of the 12 busiest are top-heavy, printable or being sold",
-    "traps": [
-     {
-      "symbol": "income",
-      "why": "the ten largest wallets hold 52% of supply - that is a handful of holders, not demand"
-     }
-    ],
+    "verdict": "nothing in this window matches a known trap pattern",
+    "traps": [],
     "clean": [
-     "Banthropic",
-     "FIX6900",
-     "Santa",
-     "ZEC",
-     "DOF"
+     "MISANTHROPIC",
+     "PUMPTRACK",
+     "INSTAR",
+     "BAWK",
+     "Bella"
     ]
    }
   },
@@ -300,19 +309,19 @@
     "precedent": "3 of today's flagged tokens resemble something already logged",
     "matches": [
      {
-      "now": "Santa",
+      "now": "MISANTHROPIC",
+      "before": "RAY",
+      "what_followed": "RAY carried the same flags at 207/min and its flow fell to 158/min over 33 rounds"
+     },
+     {
+      "now": "PUMPTRACK",
+      "before": "RAY",
+      "what_followed": "RAY carried the same flags at 207/min and its flow fell to 158/min over 33 rounds"
+     },
+     {
+      "now": "BAWK",
       "before": "RAY",
       "what_followed": "RAY carried the same flags at 584/min and its flow fell to 158/min over 33 rounds"
-     },
-     {
-      "now": "DOF",
-      "before": "RAY",
-      "what_followed": "RAY carried the same flags at 207/min and its flow fell to 158/min over 33 rounds"
-     },
-     {
-      "now": "HYPE",
-      "before": "RAY",
-      "what_followed": "RAY carried the same flags at 207/min and its flow fell to 158/min over 33 rounds"
      }
     ],
     "confidence": "fair"
@@ -323,17 +332,17 @@
    "name": "Synthesis",
    "region": "association cortex",
    "says": {
-    "call": "nothing in this window is worth acting on",
-    "focus": null,
-    "reason": "1 of the busiest tokens tripped a trap pattern; the rest are trading normally or are too small to read.",
-    "confidence": 0.1,
+    "call": "Bella is the one to watch - buyers lead, heating",
+    "focus": "Bella",
+    "reason": "167 trades/min across 432 wallets, 2.6x its own hourly average, top ten hold 26%, 528 buys against 305 sells.",
+    "confidence": 0.53,
     "overruled": ""
    }
   }
  ],
  "gate": {
   "action": "SILENCE",
-  "why": "confidence 0.10 is under the 0.55 bar"
+  "why": "confidence 0.53 is under the 0.55 bar"
  },
  "usage": {
   "in": 0,

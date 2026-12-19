@@ -20182,5 +20182,86 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-19T20:01:29+00:00",
+  "block": 483527625,
+  "mode": "rules",
+  "call": "Bella is the one to watch - buyers lead, heating",
+  "focus": "Bella",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "MISANTHROPIC",
+    "per_min": 468.6,
+    "traders": 713,
+    "top10": 0.07,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "PUMPTRACK",
+    "per_min": 396.2,
+    "traders": 730,
+    "top10": 0.13,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "INSTAR",
+    "per_min": 307.8,
+    "traders": 535,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "BAWK",
+    "per_min": 296.6,
+    "traders": 371,
+    "top10": 0.2,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Bella",
+    "per_min": 166.6,
+    "traders": 432,
+    "top10": 0.26,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SixM",
+    "per_min": 94.4,
+    "traders": 220,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "AgenC",
+    "per_min": 48.0,
+    "traders": 81,
+    "top10": 0.55,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ANTG",
+    "per_min": 40.0,
+    "traders": 99,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
