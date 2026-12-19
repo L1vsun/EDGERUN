@@ -20111,5 +20111,76 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-19T16:32:53+00:00",
+  "block": 483469841,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 714.8,
+    "traders": 818,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "Banthropic",
+    "per_min": 482.2,
+    "traders": 627,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "FIX6900",
+    "per_min": 294.2,
+    "traders": 558,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 158.0,
+    "traders": 22,
+    "top10": 0.83,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 133.0,
+    "traders": 147,
+    "top10": 0.34,
+    "flags": []
+   },
+   {
+    "symbol": "Santa",
+    "per_min": 69.6,
+    "traders": 150,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 67.2,
+    "traders": 141,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "DOF",
+    "per_min": 66.0,
+    "traders": 33,
+    "top10": 0.1,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
