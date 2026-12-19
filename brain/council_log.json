@@ -19873,5 +19873,85 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-19T00:06:31+00:00",
+  "block": 483196903,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "MPLX",
+    "per_min": 135.2,
+    "traders": 85,
+    "top10": 0.69,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 104.6,
+    "traders": 181,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "TRD",
+    "per_min": 103.2,
+    "traders": 211,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "Pnut",
+    "per_min": 41.4,
+    "traders": 69,
+    "top10": 0.58,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "ANSEM",
+    "per_min": 39.6,
+    "traders": 49,
+    "top10": 0.58,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "e/opt",
+    "per_min": 36.4,
+    "traders": 81,
+    "top10": 0.21,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "NIggerbot",
+    "per_min": 35.8,
+    "traders": 11,
+    "top10": 0.61,
+    "flags": [
+     "top-heavy",
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 35.6,
+    "traders": 32,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
