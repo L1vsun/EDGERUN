@@ -20032,5 +20032,84 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-19T11:30:45+00:00",
+  "block": 483386023,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.15,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 157.0,
+    "traders": 134,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 34.2,
+    "traders": 51,
+    "top10": 0.22,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "FLIP",
+    "per_min": 33.4,
+    "traders": 96,
+    "top10": 0.49,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 28.4,
+    "traders": 53,
+    "top10": 0.6,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "PYTH",
+    "per_min": 28.0,
+    "traders": 36,
+    "top10": 0.44,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SAVPIR",
+    "per_min": 24.2,
+    "traders": 5,
+    "top10": 0.5,
+    "flags": []
+   },
+   {
+    "symbol": "hCAT",
+    "per_min": 23.6,
+    "traders": 40,
+    "top10": 0.31,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Bonk",
+    "per_min": 23.6,
+    "traders": 33,
+    "top10": 0.3,
+    "flags": []
+   }
+  ]
  }
 ]
