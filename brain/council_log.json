@@ -19953,5 +19953,84 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-19T05:35:34+00:00",
+  "block": 483287702,
+  "mode": "rules",
+  "call": "ZOGE is the one to watch - buyers lead, heating",
+  "focus": "ZOGE",
+  "confidence": 0.5,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Santa",
+    "per_min": 199.8,
+    "traders": 423,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "wNEAR",
+    "per_min": 58.2,
+    "traders": 51,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "SOOTS",
+    "per_min": 37.2,
+    "traders": 20,
+    "top10": 0.34,
+    "flags": []
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 28.2,
+    "traders": 28,
+    "top10": 0.8,
+    "flags": []
+   },
+   {
+    "symbol": "$CCOW",
+    "per_min": 24.8,
+    "traders": 5,
+    "top10": 0.53,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "Jesus",
+    "per_min": 24.6,
+    "traders": 103,
+    "top10": 0.07,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "ZOGE",
+    "per_min": 24.0,
+    "traders": 120,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SKYNET",
+    "per_min": 23.6,
+    "traders": 101,
+    "top10": 0.99,
+    "flags": [
+     "top-heavy",
+     "buyers lead",
+     "new holders"
+    ]
+   }
+  ]
  }
 ]
