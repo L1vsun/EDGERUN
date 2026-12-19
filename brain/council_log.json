@@ -20263,5 +20263,78 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-19T23:17:15+00:00",
+  "block": 483581945,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "OSTR",
+    "per_min": 324.8,
+    "traders": 615,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 115.0,
+    "traders": 277,
+    "top10": 0.29,
+    "flags": [
+     "sellers lead"
+    ]
+   },
+   {
+    "symbol": "Home",
+    "per_min": 109.2,
+    "traders": 412,
+    "top10": 0.16,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "INSTAR",
+    "per_min": 72.2,
+    "traders": 165,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 50.6,
+    "traders": 5,
+    "top10": 0.83,
+    "flags": []
+   },
+   {
+    "symbol": "Home",
+    "per_min": 35.8,
+    "traders": 87,
+    "top10": 0.0,
+    "flags": []
+   },
+   {
+    "symbol": "JOB",
+    "per_min": 34.4,
+    "traders": 83,
+    "top10": 0.08,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "jellyjelly",
+    "per_min": 24.2,
+    "traders": 39,
+    "top10": 0.74,
+    "flags": []
+   }
+  ]
  }
 ]
