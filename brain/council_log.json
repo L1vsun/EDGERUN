@@ -20492,5 +20492,80 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-20T15:03:03+00:00",
+  "block": 483844382,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "USELESS",
+    "per_min": 176.8,
+    "traders": 126,
+    "top10": 0.39,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 155.2,
+    "traders": 184,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 101.8,
+    "traders": 164,
+    "top10": 0.58,
+    "flags": []
+   },
+   {
+    "symbol": "USFF",
+    "per_min": 72.6,
+    "traders": 268,
+    "top10": 0.0,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "KMNO",
+    "per_min": 48.6,
+    "traders": 53,
+    "top10": 0.52,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 47.6,
+    "traders": 45,
+    "top10": 0.79,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 45.4,
+    "traders": 72,
+    "top10": 0.22,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "wNEAR",
+    "per_min": 42.6,
+    "traders": 45,
+    "top10": 0.29,
+    "flags": []
+   }
+  ]
  }
 ]
