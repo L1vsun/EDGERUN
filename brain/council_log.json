@@ -20567,5 +20567,82 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-20T19:27:21+00:00",
+  "block": 483917655,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.11,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "NVDAx",
+    "per_min": 107.0,
+    "traders": 193,
+    "top10": 0.58,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 106.4,
+    "traders": 75,
+    "top10": 0.23,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "FROGBOY",
+    "per_min": 87.4,
+    "traders": 195,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 68.6,
+    "traders": 92,
+    "top10": 0.3,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 66.4,
+    "traders": 72,
+    "top10": 0.6,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "PENGU",
+    "per_min": 62.4,
+    "traders": 50,
+    "top10": 0.35,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "QUOTA",
+    "per_min": 48.0,
+    "traders": 92,
+    "top10": 0.17,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "RUNES",
+    "per_min": 40.8,
+    "traders": 116,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
