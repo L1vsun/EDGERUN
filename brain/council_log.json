@@ -20336,5 +20336,84 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-20T02:07:26+00:00",
+  "block": 483629189,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "DECLAUDE",
+    "per_min": 350.4,
+    "traders": 606,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 45.2,
+    "traders": 44,
+    "top10": 0.23,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 34.2,
+    "traders": 39,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BAWK",
+    "per_min": 33.2,
+    "traders": 85,
+    "top10": 0.19,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "jellyjelly",
+    "per_min": 20.0,
+    "traders": 15,
+    "top10": 0.75,
+    "flags": []
+   },
+   {
+    "symbol": "STONK",
+    "per_min": 20.0,
+    "traders": 43,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "Pnut",
+    "per_min": 19.8,
+    "traders": 23,
+    "top10": 0.63,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "CLAWD",
+    "per_min": 19.8,
+    "traders": 30,
+    "top10": 0.75,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
