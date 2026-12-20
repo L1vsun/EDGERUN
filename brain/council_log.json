@@ -20415,5 +20415,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-20T08:35:19+00:00",
+  "block": 483736809,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.08,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 112.4,
+    "traders": 118,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "BAWK",
+    "per_min": 48.6,
+    "traders": 106,
+    "top10": 0.2,
+    "flags": [
+     "sellers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 41.0,
+    "traders": 35,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "QUOTA",
+    "per_min": 40.6,
+    "traders": 88,
+    "top10": 0.2,
+    "flags": [
+     "sellers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 28.6,
+    "traders": 65,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "COSMICPR",
+    "per_min": 28.0,
+    "traders": 7,
+    "top10": 0.51,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "KEEP",
+    "per_min": 27.0,
+    "traders": 60,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "$MOOERS",
+    "per_min": 24.4,
+    "traders": 9,
+    "top10": 0.5,
+    "flags": []
+   }
+  ]
  }
 ]
