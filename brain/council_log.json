@@ -20879,5 +20879,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-21T18:05:53+00:00",
+  "block": 484294380,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "STONK",
+    "per_min": 415.6,
+    "traders": 321,
+    "top10": 0.22,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SOLC",
+    "per_min": 233.0,
+    "traders": 390,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "VVV",
+    "per_min": 185.6,
+    "traders": 190,
+    "top10": 0.28,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 38.0,
+    "traders": 7,
+    "top10": 0.82,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 34.0,
+    "traders": 53,
+    "top10": 0.63,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "INCOME",
+    "per_min": 30.8,
+    "traders": 68,
+    "top10": 0.16,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "FROG",
+    "per_min": 30.0,
+    "traders": 10,
+    "top10": 0.5,
+    "flags": []
+   },
+   {
+    "symbol": "OFFICENOUN",
+    "per_min": 24.4,
+    "traders": 60,
+    "top10": 0.25,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
