@@ -20725,5 +20725,80 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-21T01:49:23+00:00",
+  "block": 484023641,
+  "mode": "rules",
+  "call": "SLOP is the one to watch - buyers lead, heating",
+  "focus": "SLOP",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "SPCX",
+    "per_min": 650.2,
+    "traders": 672,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "OPENAI",
+    "per_min": 395.4,
+    "traders": 473,
+    "top10": 0.48,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PROBE",
+    "per_min": 309.8,
+    "traders": 510,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "DAUGHTER",
+    "per_min": 256.0,
+    "traders": 457,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 178.2,
+    "traders": 144,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 146.0,
+    "traders": 247,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 133.2,
+    "traders": 186,
+    "top10": 0.58,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 42.2,
+    "traders": 44,
+    "top10": 0.29,
+    "flags": [
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
