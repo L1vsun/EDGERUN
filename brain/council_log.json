@@ -20800,5 +20800,84 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-21T08:25:22+00:00",
+  "block": 484133360,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "updog",
+    "per_min": 271.0,
+    "traders": 429,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 63.8,
+    "traders": 78,
+    "top10": 0.6,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 47.8,
+    "traders": 4,
+    "top10": 0.83,
+    "flags": []
+   },
+   {
+    "symbol": "MIRIN",
+    "per_min": 32.2,
+    "traders": 84,
+    "top10": 0.04,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "$CARTSFN",
+    "per_min": 28.2,
+    "traders": 20,
+    "top10": 0.74,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "HONEY",
+    "per_min": 27.0,
+    "traders": 32,
+    "top10": 0.62,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "USELESS",
+    "per_min": 26.2,
+    "traders": 33,
+    "top10": 0.4,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "three",
+    "per_min": 24.0,
+    "traders": 113,
+    "top10": 0.13,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
