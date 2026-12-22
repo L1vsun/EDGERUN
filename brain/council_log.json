@@ -21106,5 +21106,80 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-22T15:13:10+00:00",
+  "block": 484645519,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.09,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "L2E",
+    "per_min": 321.0,
+    "traders": 663,
+    "top10": 0.42,
+    "flags": []
+   },
+   {
+    "symbol": "MSTRx",
+    "per_min": 107.2,
+    "traders": 59,
+    "top10": 0.74,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 103.6,
+    "traders": 61,
+    "top10": 0.22,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SOLC",
+    "per_min": 95.4,
+    "traders": 154,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "PAPER",
+    "per_min": 83.6,
+    "traders": 181,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "CRCLx",
+    "per_min": 71.4,
+    "traders": 27,
+    "top10": 0.59,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 41.2,
+    "traders": 50,
+    "top10": 0.61,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "MSTR",
+    "per_min": 35.8,
+    "traders": 25,
+    "top10": 0.45,
+    "flags": []
+   }
+  ]
  }
 ]
