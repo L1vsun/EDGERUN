@@ -21030,5 +21030,81 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-22T07:21:06+00:00",
+  "block": 484514750,
+  "mode": "rules",
+  "call": "HERD is the one to watch - heating, new holders",
+  "focus": "HERD",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Light",
+    "per_min": 180.6,
+    "traders": 351,
+    "top10": 0.18,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 121.4,
+    "traders": 170,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 116.8,
+    "traders": 103,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "oli",
+    "per_min": 98.8,
+    "traders": 209,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "GRIFFAIN",
+    "per_min": 54.6,
+    "traders": 38,
+    "top10": 0.49,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "GUAC",
+    "per_min": 41.6,
+    "traders": 43,
+    "top10": 0.33,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "HERD",
+    "per_min": 38.6,
+    "traders": 114,
+    "top10": 0.24,
+    "flags": [
+     "heating",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "CRYPTOGRAPHY",
+    "per_min": 36.2,
+    "traders": 71,
+    "top10": 0.29,
+    "flags": []
+   }
+  ]
  }
 ]
