@@ -21181,5 +21181,79 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-22T20:57:30+00:00",
+  "block": 484740694,
+  "mode": "rules",
+  "call": "MSTRx is the one to watch - buyers lead, heating",
+  "focus": "MSTRx",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "zANT",
+    "per_min": 877.0,
+    "traders": 1060,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "NOTE",
+    "per_min": 724.4,
+    "traders": 699,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 351.0,
+    "traders": 223,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 200.8,
+    "traders": 184,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "MSTRx",
+    "per_min": 142.6,
+    "traders": 51,
+    "top10": 0.74,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 125.4,
+    "traders": 92,
+    "top10": 0.79,
+    "flags": []
+   },
+   {
+    "symbol": "MSTR",
+    "per_min": 102.6,
+    "traders": 41,
+    "top10": 0.46,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ANTx",
+    "per_min": 86.6,
+    "traders": 44,
+    "top10": 1.0,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
