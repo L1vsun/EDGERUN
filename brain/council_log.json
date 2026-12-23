@@ -21332,5 +21332,87 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-23T07:38:18+00:00",
+  "block": 484918202,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 292.8,
+    "traders": 213,
+    "top10": 0.6,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "RoboHarm",
+    "per_min": 239.8,
+    "traders": 456,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "DOUGH",
+    "per_min": 105.8,
+    "traders": 241,
+    "top10": 0.25,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "\u23f8\ufe0f",
+    "per_min": 90.0,
+    "traders": 189,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SI",
+    "per_min": 43.6,
+    "traders": 96,
+    "top10": 0.2,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "DOOM",
+    "per_min": 36.8,
+    "traders": 107,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "SOLC",
+    "per_min": 33.4,
+    "traders": 74,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 33.2,
+    "traders": 30,
+    "top10": 0.79,
+    "flags": [
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
