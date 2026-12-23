@@ -21255,5 +21255,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-23T01:09:12+00:00",
+  "block": 484810348,
+  "mode": "rules",
+  "call": "CARDS is the one to watch - buyers lead, heating",
+  "focus": "CARDS",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Sophisticat",
+    "per_min": 271.8,
+    "traders": 537,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "YELPE",
+    "per_min": 227.0,
+    "traders": 441,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SOLC",
+    "per_min": 99.8,
+    "traders": 146,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 88.2,
+    "traders": 92,
+    "top10": 0.61,
+    "flags": []
+   },
+   {
+    "symbol": "Henry",
+    "per_min": 56.8,
+    "traders": 224,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Grinch",
+    "per_min": 49.8,
+    "traders": 124,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "CARDS",
+    "per_min": 42.4,
+    "traders": 47,
+    "top10": 0.72,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "santahat",
+    "per_min": 42.4,
+    "traders": 114,
+    "top10": 0.21,
+    "flags": []
+   }
+  ]
  }
 ]
