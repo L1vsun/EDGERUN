@@ -21487,5 +21487,80 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-23T21:04:31+00:00",
+  "block": 485141924,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "GPRO",
+    "per_min": 926.6,
+    "traders": 1400,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "OPENAI",
+    "per_min": 446.4,
+    "traders": 401,
+    "top10": 0.49,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 153.0,
+    "traders": 112,
+    "top10": 0.63,
+    "flags": []
+   },
+   {
+    "symbol": "VIOLET",
+    "per_min": 101.6,
+    "traders": 242,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 93.4,
+    "traders": 81,
+    "top10": 0.42,
+    "flags": []
+   },
+   {
+    "symbol": "GPC",
+    "per_min": 93.0,
+    "traders": 167,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ETCHY",
+    "per_min": 69.0,
+    "traders": 106,
+    "top10": 0.48,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SI",
+    "per_min": 61.8,
+    "traders": 276,
+    "top10": 0.35,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
