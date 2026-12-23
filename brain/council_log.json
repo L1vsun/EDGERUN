@@ -21414,5 +21414,78 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-23T15:30:56+00:00",
+  "block": 485049295,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.11,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 1989.6,
+    "traders": 2097,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 351.2,
+    "traders": 405,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 215.6,
+    "traders": 134,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 209.4,
+    "traders": 83,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 108.2,
+    "traders": 56,
+    "top10": 0.64,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 84.4,
+    "traders": 57,
+    "top10": 0.22,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "FRONTIER",
+    "per_min": 81.0,
+    "traders": 124,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Qavvi",
+    "per_min": 66.4,
+    "traders": 160,
+    "top10": 0.21,
+    "flags": []
+   }
+  ]
  }
 ]
