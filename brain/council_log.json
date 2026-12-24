@@ -21639,5 +21639,77 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-24T08:19:15+00:00",
+  "block": 485329238,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.03,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "ANT",
+    "per_min": 203.2,
+    "traders": 242,
+    "top10": 0.46,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 136.6,
+    "traders": 104,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 53.8,
+    "traders": 46,
+    "top10": 0.79,
+    "flags": []
+   },
+   {
+    "symbol": "MET",
+    "per_min": 48.8,
+    "traders": 58,
+    "top10": 0.32,
+    "flags": []
+   },
+   {
+    "symbol": "SPX",
+    "per_min": 46.6,
+    "traders": 89,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 43.6,
+    "traders": 60,
+    "top10": 0.15,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "SA",
+    "per_min": 43.2,
+    "traders": 115,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "TDCCP",
+    "per_min": 41.0,
+    "traders": 30,
+    "top10": 0.62,
+    "flags": [
+     "top-heavy",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
