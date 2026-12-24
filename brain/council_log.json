@@ -21786,5 +21786,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-24T21:01:30+00:00",
+  "block": 485539918,
+  "mode": "rules",
+  "call": "HYPE is the one to watch - buyers lead, heating",
+  "focus": "HYPE",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "HYPE",
+    "per_min": 153.4,
+    "traders": 73,
+    "top10": 0.22,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "OPENAI",
+    "per_min": 113.4,
+    "traders": 137,
+    "top10": 0.43,
+    "flags": []
+   },
+   {
+    "symbol": "e\u02e3ball",
+    "per_min": 108.8,
+    "traders": 311,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "MSTRx",
+    "per_min": 67.6,
+    "traders": 63,
+    "top10": 0.74,
+    "flags": [
+     "sellers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 64.2,
+    "traders": 6,
+    "top10": 0.82,
+    "flags": []
+   },
+   {
+    "symbol": "MSTR",
+    "per_min": 62.6,
+    "traders": 42,
+    "top10": 0.33,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 32.4,
+    "traders": 44,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "NETCHY",
+    "per_min": 23.8,
+    "traders": 75,
+    "top10": 0.24,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
