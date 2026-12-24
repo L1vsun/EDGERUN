@@ -21711,5 +21711,80 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-24T15:49:37+00:00",
+  "block": 485453732,
+  "mode": "rules",
+  "call": "ZOGE is the one to watch - buyers lead, heating",
+  "focus": "ZOGE",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "ANT",
+    "per_min": 653.4,
+    "traders": 591,
+    "top10": 0.45,
+    "flags": []
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 272.6,
+    "traders": 19,
+    "top10": 0.82,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 163.4,
+    "traders": 170,
+    "top10": 0.63,
+    "flags": []
+   },
+   {
+    "symbol": "GPRO",
+    "per_min": 138.2,
+    "traders": 165,
+    "top10": 0.16,
+    "flags": []
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 88.2,
+    "traders": 80,
+    "top10": 0.26,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 66.0,
+    "traders": 61,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JOB",
+    "per_min": 35.2,
+    "traders": 87,
+    "top10": 0.09,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PAIR",
+    "per_min": 31.4,
+    "traders": 79,
+    "top10": 0.18,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
