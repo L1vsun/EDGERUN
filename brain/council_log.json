@@ -22021,5 +22021,80 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-25T16:14:46+00:00",
+  "block": 485860020,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.08,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 280.0,
+    "traders": 274,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 144.6,
+    "traders": 237,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "REPL",
+    "per_min": 74.4,
+    "traders": 141,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Twitter",
+    "per_min": 72.0,
+    "traders": 248,
+    "top10": 0.21,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 45.2,
+    "traders": 61,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "$MMUPS",
+    "per_min": 35.2,
+    "traders": 10,
+    "top10": 0.53,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "Larry",
+    "per_min": 33.8,
+    "traders": 76,
+    "top10": 0.26,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "OPENAI",
+    "per_min": 33.4,
+    "traders": 47,
+    "top10": 0.43,
+    "flags": []
+   }
+  ]
  }
 ]
