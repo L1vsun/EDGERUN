@@ -22096,5 +22096,83 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-25T21:25:44+00:00",
+  "block": 485946288,
+  "mode": "rules",
+  "call": "SKYNET is the one to watch - buyers lead, new holders",
+  "focus": "SKYNET",
+  "confidence": 0.49,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Scramble",
+    "per_min": 681.8,
+    "traders": 961,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "Bonk",
+    "per_min": 129.6,
+    "traders": 172,
+    "top10": 0.3,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 96.4,
+    "traders": 118,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 94.4,
+    "traders": 82,
+    "top10": 0.15,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "OPENAI",
+    "per_min": 87.0,
+    "traders": 132,
+    "top10": 0.43,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 82.0,
+    "traders": 103,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "SKYNET",
+    "per_min": 70.2,
+    "traders": 64,
+    "top10": 0.3,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "neet",
+    "per_min": 63.8,
+    "traders": 59,
+    "top10": 0.18,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
