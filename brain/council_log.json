@@ -21941,5 +21941,85 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-25T08:36:02+00:00",
+  "block": 485732730,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "HELP",
+    "per_min": 865.0,
+    "traders": 796,
+    "top10": 0.74,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "VLT",
+    "per_min": 301.0,
+    "traders": 64,
+    "top10": 0.23,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JELLYT",
+    "per_min": 239.4,
+    "traders": 392,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "RACCT",
+    "per_min": 206.0,
+    "traders": 371,
+    "top10": 0.29,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JLP",
+    "per_min": 82.6,
+    "traders": 54,
+    "top10": 0.61,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 56.8,
+    "traders": 47,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TDCCP",
+    "per_min": 46.0,
+    "traders": 41,
+    "top10": 0.62,
+    "flags": [
+     "top-heavy",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Pilly",
+    "per_min": 41.4,
+    "traders": 78,
+    "top10": 0.26,
+    "flags": []
+   }
+  ]
  }
 ]
