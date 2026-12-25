@@ -21863,5 +21863,83 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-25T01:31:42+00:00",
+  "block": 485614887,
+  "mode": "rules",
+  "call": "ZOGE is the one to watch - buyers lead, heating",
+  "focus": "ZOGE",
+  "confidence": 0.5,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 324.2,
+    "traders": 334,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "GEOD",
+    "per_min": 178.2,
+    "traders": 115,
+    "top10": 0.48,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "MIMI",
+    "per_min": 80.2,
+    "traders": 127,
+    "top10": 0.36,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "FLOAT",
+    "per_min": 35.0,
+    "traders": 49,
+    "top10": 0.22,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "IBM",
+    "per_min": 34.6,
+    "traders": 48,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "ZECT",
+    "per_min": 33.8,
+    "traders": 69,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "ZOGE",
+    "per_min": 24.6,
+    "traders": 115,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "JOB",
+    "per_min": 24.2,
+    "traders": 66,
+    "top10": 0.09,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
