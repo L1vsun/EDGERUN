@@ -22174,5 +22174,85 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-26T01:28:52+00:00",
+  "block": 486013773,
+  "mode": "rules",
+  "call": "OPENNEON is the one to watch - buyers lead, heating",
+  "focus": "OPENNEON",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "SANT",
+    "per_min": 154.8,
+    "traders": 365,
+    "top10": 0.02,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Scanny",
+    "per_min": 92.2,
+    "traders": 224,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 76.0,
+    "traders": 90,
+    "top10": 0.15,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Bonk",
+    "per_min": 71.8,
+    "traders": 132,
+    "top10": 0.3,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 70.4,
+    "traders": 56,
+    "top10": 0.8,
+    "flags": []
+   },
+   {
+    "symbol": "ORCA",
+    "per_min": 59.0,
+    "traders": 36,
+    "top10": 0.48,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ME",
+    "per_min": 37.4,
+    "traders": 26,
+    "top10": 0.69,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "OPENNEON",
+    "per_min": 35.8,
+    "traders": 105,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
