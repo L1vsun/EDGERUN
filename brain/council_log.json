@@ -22329,5 +22329,80 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-26T14:41:12+00:00",
+  "block": 486233922,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.08,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "cbBTC",
+    "per_min": 98.2,
+    "traders": 103,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "Dexfreener",
+    "per_min": 76.8,
+    "traders": 185,
+    "top10": 0.24,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 30.0,
+    "traders": 39,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "PEPAD",
+    "per_min": 30.0,
+    "traders": 11,
+    "top10": 0.14,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "2027",
+    "per_min": 29.8,
+    "traders": 63,
+    "top10": 0.44,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "2Z",
+    "per_min": 28.6,
+    "traders": 29,
+    "top10": 0.43,
+    "flags": []
+   },
+   {
+    "symbol": "dvd",
+    "per_min": 27.8,
+    "traders": 12,
+    "top10": 0.52,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "TAPP",
+    "per_min": 26.4,
+    "traders": 76,
+    "top10": 0.2,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
