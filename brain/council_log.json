@@ -22479,5 +22479,81 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-26T22:55:56+00:00",
+  "block": 486371123,
+  "mode": "rules",
+  "call": "WATERDROP is the one to watch - buyers lead, heating",
+  "focus": "WATERDROP",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Memecoin",
+    "per_min": 573.8,
+    "traders": 842,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "GLITCH",
+    "per_min": 153.0,
+    "traders": 285,
+    "top10": 0.23,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 109.2,
+    "traders": 183,
+    "top10": 0.3,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 92.8,
+    "traders": 96,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 68.4,
+    "traders": 106,
+    "top10": 0.6,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "PIPE",
+    "per_min": 59.4,
+    "traders": 29,
+    "top10": 0.7,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TAPP",
+    "per_min": 42.6,
+    "traders": 87,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 41.6,
+    "traders": 48,
+    "top10": 0.27,
+    "flags": [
+     "sellers lead",
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
