@@ -22555,5 +22555,86 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-27T02:17:24+00:00",
+  "block": 486427166,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "OPENAI",
+    "per_min": 69.0,
+    "traders": 69,
+    "top10": 0.43,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "IF",
+    "per_min": 25.4,
+    "traders": 62,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "Pilly",
+    "per_min": 23.6,
+    "traders": 53,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "ORCA",
+    "per_min": 22.8,
+    "traders": 29,
+    "top10": 0.49,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "TRUMP",
+    "per_min": 13.6,
+    "traders": 20,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "$AURA",
+    "per_min": 12.2,
+    "traders": 13,
+    "top10": 0.77,
+    "flags": [
+     "top-heavy",
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "PLOFO",
+    "per_min": 11.8,
+    "traders": 5,
+    "top10": 0.5,
+    "flags": []
+   },
+   {
+    "symbol": "$1",
+    "per_min": 11.2,
+    "traders": 37,
+    "top10": 0.19,
+    "flags": [
+     "cooling"
+    ]
+   }
+  ]
  }
 ]
