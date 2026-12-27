@@ -22636,5 +22636,85 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-27T09:12:40+00:00",
+  "block": 486542481,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.15,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "NVDAx",
+    "per_min": 56.8,
+    "traders": 144,
+    "top10": 0.63,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "FLYWHEEL",
+    "per_min": 43.6,
+    "traders": 182,
+    "top10": 0.08,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "P27",
+    "per_min": 41.2,
+    "traders": 173,
+    "top10": 0.01,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Hedwig",
+    "per_min": 29.6,
+    "traders": 91,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "song",
+    "per_min": 27.8,
+    "traders": 7,
+    "top10": 0.5,
+    "flags": []
+   },
+   {
+    "symbol": "JITTER",
+    "per_min": 18.6,
+    "traders": 11,
+    "top10": 0.53,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "SCAT",
+    "per_min": 16.4,
+    "traders": 50,
+    "top10": 0.03,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "$TRUMPET",
+    "per_min": 15.4,
+    "traders": 14,
+    "top10": 0.6,
+    "flags": [
+     "top-heavy"
+    ]
+   }
+  ]
  }
 ]
