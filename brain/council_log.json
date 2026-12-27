@@ -22791,5 +22791,78 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-27T20:54:51+00:00",
+  "block": 486737341,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "RUSH",
+    "per_min": 1301.2,
+    "traders": 1364,
+    "top10": 0.82,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "RUSHPAD",
+    "per_min": 462.0,
+    "traders": 732,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "Max",
+    "per_min": 61.6,
+    "traders": 157,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "LEAN",
+    "per_min": 41.4,
+    "traders": 64,
+    "top10": 0.23,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Orwell",
+    "per_min": 36.0,
+    "traders": 71,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "IMAGINE",
+    "per_min": 25.4,
+    "traders": 61,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "TAPP",
+    "per_min": 17.6,
+    "traders": 38,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 16.2,
+    "traders": 37,
+    "top10": 0.27,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
