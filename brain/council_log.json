@@ -22942,5 +22942,85 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-28T07:44:09+00:00",
+  "block": 486917503,
+  "mode": "rules",
+  "call": "CTO is the one to watch - buyers lead, heating",
+  "focus": "CTO",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "CTO",
+    "per_min": 257.0,
+    "traders": 417,
+    "top10": 0.24,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 90.0,
+    "traders": 50,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "27",
+    "per_min": 41.4,
+    "traders": 173,
+    "top10": 0.04,
+    "flags": [
+     "buyers lead",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "CTO",
+    "per_min": 35.4,
+    "traders": 60,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "HNT",
+    "per_min": 33.8,
+    "traders": 18,
+    "top10": 0.28,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "$rukibo",
+    "per_min": 30.4,
+    "traders": 13,
+    "top10": 0.52,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "Ban",
+    "per_min": 27.0,
+    "traders": 27,
+    "top10": 0.93,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Anything",
+    "per_min": 24.2,
+    "traders": 57,
+    "top10": 0.29,
+    "flags": []
+   }
+  ]
  }
 ]
