@@ -23255,5 +23255,78 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-29T17:43:30+00:00",
+  "block": 487482281,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "100m",
+    "per_min": 558.0,
+    "traders": 935,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 201.4,
+    "traders": 160,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "Max",
+    "per_min": 136.0,
+    "traders": 342,
+    "top10": 0.26,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 82.2,
+    "traders": 166,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "GPRO",
+    "per_min": 81.6,
+    "traders": 120,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 75.6,
+    "traders": 102,
+    "top10": 0.29,
+    "flags": []
+   },
+   {
+    "symbol": "FUDEL",
+    "per_min": 67.2,
+    "traders": 150,
+    "top10": 0.26,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SOLC",
+    "per_min": 66.2,
+    "traders": 116,
+    "top10": 0.25,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
