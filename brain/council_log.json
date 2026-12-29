@@ -23099,5 +23099,84 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-29T02:09:45+00:00",
+  "block": 487223857,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "CLANK",
+    "per_min": 194.8,
+    "traders": 372,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "KMNO",
+    "per_min": 148.0,
+    "traders": 108,
+    "top10": 0.51,
+    "flags": []
+   },
+   {
+    "symbol": "CUBAHOUSE",
+    "per_min": 45.4,
+    "traders": 88,
+    "top10": 0.26,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SOLC",
+    "per_min": 42.8,
+    "traders": 70,
+    "top10": 0.22,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 42.2,
+    "traders": 59,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "POV",
+    "per_min": 27.0,
+    "traders": 58,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "STRTPR",
+    "per_min": 25.2,
+    "traders": 11,
+    "top10": 0.52,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "gtfo",
+    "per_min": 23.6,
+    "traders": 13,
+    "top10": 0.51,
+    "flags": [
+     "top-heavy",
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
