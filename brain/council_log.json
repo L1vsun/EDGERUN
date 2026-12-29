@@ -23328,5 +23328,89 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-29T23:06:54+00:00",
+  "block": 487571731,
+  "mode": "rules",
+  "call": "PsyopAnime is the one to watch - buyers lead, heating",
+  "focus": "PsyopAnime",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 201.2,
+    "traders": 224,
+    "top10": 0.6,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PsyopAnime",
+    "per_min": 62.0,
+    "traders": 61,
+    "top10": 0.19,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "$WIF",
+    "per_min": 43.0,
+    "traders": 44,
+    "top10": 0.35,
+    "flags": []
+   },
+   {
+    "symbol": "NVDAx",
+    "per_min": 34.4,
+    "traders": 48,
+    "top10": 0.63,
+    "flags": []
+   },
+   {
+    "symbol": "SPX",
+    "per_min": 28.2,
+    "traders": 23,
+    "top10": 0.16,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PERC",
+    "per_min": 26.4,
+    "traders": 65,
+    "top10": 0.25,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "2028",
+    "per_min": 21.2,
+    "traders": 56,
+    "top10": 0.2,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "2Z",
+    "per_min": 18.4,
+    "traders": 17,
+    "top10": 0.43,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
