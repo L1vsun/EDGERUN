@@ -23562,5 +23562,83 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2026-12-30T19:03:20+00:00",
+  "block": 487903799,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.12,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "SOCK",
+    "per_min": 318.8,
+    "traders": 544,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "MM",
+    "per_min": 249.4,
+    "traders": 421,
+    "top10": 0.24,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 196.8,
+    "traders": 254,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "wNEAR",
+    "per_min": 149.4,
+    "traders": 81,
+    "top10": 0.29,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "jellyjelly",
+    "per_min": 53.8,
+    "traders": 36,
+    "top10": 0.74,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SPYx",
+    "per_min": 37.6,
+    "traders": 27,
+    "top10": 0.62,
+    "flags": []
+   },
+   {
+    "symbol": "2027",
+    "per_min": 35.8,
+    "traders": 73,
+    "top10": 0.11,
+    "flags": [
+     "buyers lead",
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "Lockette",
+    "per_min": 34.4,
+    "traders": 77,
+    "top10": 0.36,
+    "flags": [
+     "buyers lead"
+    ]
+   }
+  ]
  }
 ]
