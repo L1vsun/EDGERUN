@@ -23412,5 +23412,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-30T03:38:05+00:00",
+  "block": 487646968,
+  "mode": "rules",
+  "call": "HYPE is the one to watch - buyers lead, heating",
+  "focus": "HYPE",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "HYPE",
+    "per_min": 163.2,
+    "traders": 85,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "2027",
+    "per_min": 138.6,
+    "traders": 220,
+    "top10": 0.1,
+    "flags": []
+   },
+   {
+    "symbol": "Ban",
+    "per_min": 103.4,
+    "traders": 59,
+    "top10": 0.93,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "Max",
+    "per_min": 77.8,
+    "traders": 138,
+    "top10": 0.23,
+    "flags": []
+   },
+   {
+    "symbol": "KMNO",
+    "per_min": 57.8,
+    "traders": 57,
+    "top10": 0.51,
+    "flags": []
+   },
+   {
+    "symbol": "FIGHT",
+    "per_min": 39.2,
+    "traders": 31,
+    "top10": 0.79,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "SHIFT",
+    "per_min": 33.8,
+    "traders": 71,
+    "top10": 0.15,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "PENGU",
+    "per_min": 30.2,
+    "traders": 44,
+    "top10": 0.35,
+    "flags": []
+   }
+  ]
  }
 ]
