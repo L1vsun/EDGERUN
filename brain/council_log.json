@@ -23640,5 +23640,83 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-31T00:34:11+00:00",
+  "block": 487995455,
+  "mode": "rules",
+  "call": "RAY is the one to watch - buyers lead, heating",
+  "focus": "RAY",
+  "confidence": 0.53,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "PUMP",
+    "per_min": 631.6,
+    "traders": 676,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 563.8,
+    "traders": 252,
+    "top10": 0.13,
+    "flags": []
+   },
+   {
+    "symbol": "RAY",
+    "per_min": 321.4,
+    "traders": 120,
+    "top10": 0.8,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 210.4,
+    "traders": 323,
+    "top10": 0.3,
+    "flags": []
+   },
+   {
+    "symbol": "PENGU",
+    "per_min": 125.4,
+    "traders": 38,
+    "top10": 0.35,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "Max",
+    "per_min": 95.6,
+    "traders": 292,
+    "top10": 0.23,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 81.2,
+    "traders": 117,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "WIFYEAR",
+    "per_min": 74.4,
+    "traders": 190,
+    "top10": 0.58,
+    "flags": [
+     "top-heavy",
+     "buyers lead",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
