@@ -23718,5 +23718,82 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2026-12-31T07:42:12+00:00",
+  "block": 488114270,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.11,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "AINN",
+    "per_min": 102.8,
+    "traders": 207,
+    "top10": 0.16,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "USELESS",
+    "per_min": 44.8,
+    "traders": 38,
+    "top10": 0.39,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 44.4,
+    "traders": 131,
+    "top10": 0.33,
+    "flags": [
+     "sellers lead"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 41.6,
+    "traders": 64,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "KMNO",
+    "per_min": 41.2,
+    "traders": 64,
+    "top10": 0.51,
+    "flags": []
+   },
+   {
+    "symbol": "2027",
+    "per_min": 34.0,
+    "traders": 53,
+    "top10": 0.11,
+    "flags": []
+   },
+   {
+    "symbol": "CLAUDE",
+    "per_min": 30.8,
+    "traders": 77,
+    "top10": 0.23,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "AgenC",
+    "per_min": 30.6,
+    "traders": 47,
+    "top10": 0.55,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
