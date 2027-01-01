@@ -23962,5 +23962,74 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2027-01-01T02:27:36+00:00",
+  "block": 488426435,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "free",
+    "per_min": 552.4,
+    "traders": 909,
+    "top10": 0.2,
+    "flags": []
+   },
+   {
+    "symbol": "SPCX",
+    "per_min": 374.0,
+    "traders": 509,
+    "top10": 0.26,
+    "flags": []
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 108.4,
+    "traders": 106,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "KMNO",
+    "per_min": 81.2,
+    "traders": 57,
+    "top10": 0.51,
+    "flags": []
+   },
+   {
+    "symbol": "SF",
+    "per_min": 68.0,
+    "traders": 140,
+    "top10": 0.27,
+    "flags": []
+   },
+   {
+    "symbol": "HYPE",
+    "per_min": 43.4,
+    "traders": 38,
+    "top10": 0.22,
+    "flags": []
+   },
+   {
+    "symbol": "CLAUDIA",
+    "per_min": 41.6,
+    "traders": 55,
+    "top10": 0.2,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "AINN",
+    "per_min": 35.2,
+    "traders": 56,
+    "top10": 0.16,
+    "flags": []
+   }
+  ]
  }
 ]
