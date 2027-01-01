@@ -24031,5 +24031,89 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2027-01-01T10:04:33+00:00",
+  "block": 488553307,
+  "mode": "rules",
+  "call": "AGENT4 is the one to watch - heating, new holders",
+  "focus": "AGENT4",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "FART",
+    "per_min": 140.2,
+    "traders": 305,
+    "top10": 0.23,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "SAM",
+    "per_min": 115.2,
+    "traders": 394,
+    "top10": 0.21,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "$LEANBOY",
+    "per_min": 100.4,
+    "traders": 444,
+    "top10": 0.21,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "KINS",
+    "per_min": 92.6,
+    "traders": 127,
+    "top10": 0.21,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "cbBTC",
+    "per_min": 82.0,
+    "traders": 87,
+    "top10": 0.12,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "MARGARET",
+    "per_min": 73.4,
+    "traders": 192,
+    "top10": 0.23,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 70.0,
+    "traders": 68,
+    "top10": 0.6,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "AGENT4",
+    "per_min": 67.8,
+    "traders": 167,
+    "top10": 0.19,
+    "flags": [
+     "heating",
+     "new holders"
+    ]
+   }
+  ]
  }
 ]
