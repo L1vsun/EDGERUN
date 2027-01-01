@@ -24193,5 +24193,79 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2027-01-01T23:57:19+00:00",
+  "block": 488784400,
+  "mode": "rules",
+  "call": "three is the one to watch - buyers lead, heating",
+  "focus": "three",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "WAR",
+    "per_min": 498.4,
+    "traders": 824,
+    "top10": 0.18,
+    "flags": []
+   },
+   {
+    "symbol": "5Chan",
+    "per_min": 78.0,
+    "traders": 165,
+    "top10": 0.21,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "0",
+    "per_min": 56.0,
+    "traders": 168,
+    "top10": 0.25,
+    "flags": []
+   },
+   {
+    "symbol": "DIABLO",
+    "per_min": 44.8,
+    "traders": 109,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "three",
+    "per_min": 41.0,
+    "traders": 142,
+    "top10": 0.14,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "CLAUDETERM",
+    "per_min": 37.2,
+    "traders": 79,
+    "top10": 0.25,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "$WIF",
+    "per_min": 23.8,
+    "traders": 32,
+    "top10": 0.34,
+    "flags": []
+   },
+   {
+    "symbol": "AINN",
+    "per_min": 21.2,
+    "traders": 40,
+    "top10": 0.17,
+    "flags": []
+   }
+  ]
  }
 ]
