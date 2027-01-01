@@ -24115,5 +24115,83 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2027-01-01T18:24:51+00:00",
+  "block": 488692185,
+  "mode": "rules",
+  "call": "SIR is the one to watch - heating, new holders",
+  "focus": "SIR",
+  "confidence": 0.52,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "LM",
+    "per_min": 809.0,
+    "traders": 1397,
+    "top10": 0.14,
+    "flags": [
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "SIR",
+    "per_min": 120.2,
+    "traders": 216,
+    "top10": 0.25,
+    "flags": [
+     "heating",
+     "new holders"
+    ]
+   },
+   {
+    "symbol": "2027SH",
+    "per_min": 109.8,
+    "traders": 200,
+    "top10": 0.25,
+    "flags": [
+     "cooling"
+    ]
+   },
+   {
+    "symbol": "JUP",
+    "per_min": 80.4,
+    "traders": 120,
+    "top10": 0.15,
+    "flags": []
+   },
+   {
+    "symbol": "P27",
+    "per_min": 80.4,
+    "traders": 68,
+    "top10": 0.16,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "ZEC",
+    "per_min": 79.2,
+    "traders": 140,
+    "top10": 0.3,
+    "flags": []
+   },
+   {
+    "symbol": "DIABLO",
+    "per_min": 61.8,
+    "traders": 176,
+    "top10": 0.19,
+    "flags": []
+   },
+   {
+    "symbol": "MARGARET",
+    "per_min": 58.2,
+    "traders": 113,
+    "top10": 0.18,
+    "flags": [
+     "new holders"
+    ]
+   }
+  ]
  }
 ]
