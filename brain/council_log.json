@@ -24267,5 +24267,86 @@
     "flags": []
    }
   ]
+ },
+ {
+  "at": "2027-01-02T05:31:12+00:00",
+  "block": 488877091,
+  "mode": "rules",
+  "call": "nothing in this window is worth acting on",
+  "focus": null,
+  "confidence": 0.1,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "Normie",
+    "per_min": 307.4,
+    "traders": 562,
+    "top10": 0.3,
+    "flags": []
+   },
+   {
+    "symbol": "HONEY",
+    "per_min": 128.4,
+    "traders": 27,
+    "top10": 0.55,
+    "flags": [
+     "buyers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "LiveWar",
+    "per_min": 85.8,
+    "traders": 152,
+    "top10": 0.14,
+    "flags": []
+   },
+   {
+    "symbol": "P27",
+    "per_min": 69.0,
+    "traders": 68,
+    "top10": 0.15,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "SKR",
+    "per_min": 59.8,
+    "traders": 94,
+    "top10": 0.61,
+    "flags": [
+     "sellers lead",
+     "heating"
+    ]
+   },
+   {
+    "symbol": "BIRB",
+    "per_min": 56.6,
+    "traders": 12,
+    "top10": 0.83,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "ANT",
+    "per_min": 46.4,
+    "traders": 128,
+    "top10": 0.23,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "MET",
+    "per_min": 40.0,
+    "traders": 28,
+    "top10": 0.33,
+    "flags": [
+     "heating"
+    ]
+   }
+  ]
  }
 ]
