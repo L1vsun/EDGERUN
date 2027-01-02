@@ -24348,5 +24348,83 @@
     ]
    }
   ]
+ },
+ {
+  "at": "2027-01-02T13:02:49+00:00",
+  "block": 489002569,
+  "mode": "rules",
+  "call": "SAM is the one to watch - heating, new holders",
+  "focus": "SAM",
+  "confidence": 0.51,
+  "action": "SILENCE",
+  "tokens": [
+   {
+    "symbol": "DIABLO",
+    "per_min": 146.6,
+    "traders": 388,
+    "top10": 0.24,
+    "flags": [
+     "heating"
+    ]
+   },
+   {
+    "symbol": "PUMP",
+    "per_min": 124.4,
+    "traders": 106,
+    "top10": 0.6,
+    "flags": []
+   },
+   {
+    "symbol": "Ban",
+    "per_min": 110.6,
+    "traders": 49,
+    "top10": 0.96,
+    "flags": []
+   },
+   {
+    "symbol": "GROKME",
+    "per_min": 67.2,
+    "traders": 124,
+    "top10": 0.21,
+    "flags": []
+   },
+   {
+    "symbol": "MEW",
+    "per_min": 52.2,
+    "traders": 88,
+    "top10": 0.22,
+    "flags": [
+     "buyers lead"
+    ]
+   },
+   {
+    "symbol": "MONY",
+    "per_min": 51.0,
+    "traders": 19,
+    "top10": 0.69,
+    "flags": [
+     "top-heavy"
+    ]
+   },
+   {
+    "symbol": "CINDERWAKE",
+    "per_min": 48.8,
+    "traders": 125,
+    "top10": 0.28,
+    "flags": [
+     "sellers lead"
+    ]
+   },
+   {
+    "symbol": "CCC",
+    "per_min": 39.2,
+    "traders": 29,
+    "top10": 0.4,
+    "flags": [
+     "sellers lead",
+     "heating"
+    ]
+   }
+  ]
  }
 ]
